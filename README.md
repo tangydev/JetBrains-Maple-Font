@@ -1,6 +1,6 @@
 # JetBrains Maple
 
-<img width="1141" height="554" alt="image" src="https://github.com/user-attachments/assets/17c33bab-79ad-49ac-87b3-78ed16319fbf" />
+<img width="844" height="315" alt="image" src="https://github.com/user-attachments/assets/a280b166-7d03-4c2d-aa68-f9f3c22d8929" />
 
 This is a mashup of my two favorite coding fonts.
 
@@ -12,6 +12,6 @@ How it works:
 ```json
 {
     "editor.fontFamily": "'JetBrains Maple', monospace",
-    "workbench.colorTheme": "Operator Mono Dark Modern Theme",
+    "workbench.colorTheme": "Catppuccin by tpsTech Macchiato",
 }
 ```
